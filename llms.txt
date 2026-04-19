@@ -1,0 +1,14 @@
+Site Name: Spylt Protein Drink
+
+Summary:
+Spylt Protein Drink offers a vibrant, interactive beverage experience with a variety of tasty protein‑rich flavors. Built with React, Tailwind CSS, and GSAP, the site showcases smooth animations and detailed nutrition info, helping fitness enthusiasts find the perfect shake to power their workouts.
+
+Key Pages:
+- Home (/) – Hero animation and introductory showcase of the brand.
+- Flavors (/flavors) – Interactive slider displaying each protein flavor with vibrant visuals.
+- Nutrition (/nutrition) – Detailed breakdown of ingredients and health benefits.
+- Benefits (/benefits) – Highlights of performance gains and lifestyle advantages.
+- Testimonials (/testimonials) – Real‑user reviews and success stories.
+
+Target Keywords:
+protein drink, interactive beverage, Spylt protein, flavourful protein shake, healthy nutrition, fitness supplement, GSAP animation, React beverage UI
